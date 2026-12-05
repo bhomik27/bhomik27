@@ -1,98 +1,56 @@
-<h1 align="center">Hi 👋, I'm Bhomik Maheshwari</h1>
-<h3 align="center">Backend Engineer | Node.js · NestJS · Python | LLM &amp; RAG Applications | Cybersecurity Platforms</h3>
+<h1 align="center">Bhomik Maheshwari</h1>
+<p align="center"><b>Backend Engineer</b> &nbsp;·&nbsp; Node.js · NestJS · Python &nbsp;·&nbsp; LLM &amp; RAG Applications &nbsp;·&nbsp; Cybersecurity Platforms</p>
 
 <p align="center">
-  <a href="https://github.com/ryo-ma/github-profile-trophy">
-    <img src="https://github-profile-trophy.vercel.app/?username=bhomik27&theme=algolia" alt="bhomik27" />
-  </a>
+  <a href="https://www.linkedin.com/in/bhomik27/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:bhomikmaheshwari27@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="https://www.leetcode.com/bhomi27"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=flat-square&logo=leetcode&logoColor=black" alt="LeetCode" /></a>
+  <a href="https://www.hackerrank.com/bhomikmaheshwar1"><img src="https://img.shields.io/badge/HackerRank-2EC866?style=flat-square&logo=hackerrank&logoColor=white" alt="HackerRank" /></a>
+  <a href="https://auth.geeksforgeeks.org/user/bhomik27"><img src="https://img.shields.io/badge/GeeksforGeeks-2F8D46?style=flat-square&logo=geeksforgeeks&logoColor=white" alt="GeeksforGeeks" /></a>
 </p>
 
 ---
 
-### 👨‍💻 About Me
+## About
 
-- 🧑‍💻 Backend developer with **1+ year of experience** building REST APIs, real-time services and search layers. At **StraightArc Technologies** (Mar 2025 – Apr 2026) I worked on **CyberRange**, a licensed cybersecurity training platform, and a **SOC (Security Operations Center)** application.
-- 💬 Owned a **real-time chat service** (Node.js, Socket.io) integrated into CyberRange, used by students, professors and security professionals.
-- 🤖 Currently in **Airtribe's AI-first software developer cohort**, building with **Python, LLMs, RAG and tool calling**.
-- 🔐 Interested in **secure API design, security tooling and AI-powered developer tools**
-- 💡 Ask me about: **Node.js, NestJS, Django REST Framework, MySQL, Elasticsearch/OpenSearch, Socket.io, Docker/Podman**
-- 🔭 Open to **backend and AI engineering roles**
-- 📫 Reach me at **bhomikmaheshwari27@gmail.com**
-- 📄 More about my work: [LinkedIn](https://www.linkedin.com/in/bhomik27/)
+Backend engineer with 1+ year of production experience building REST APIs, real-time services and search layers. I design secure, maintainable backends and I'm now extending that foundation into LLM-powered applications: RAG, tool calling and agent workflows.
 
----
+Open to **backend and AI engineering roles**.
 
-### 🚀 Featured Projects
+## Experience
+
+**Software Developer, StraightArc Technologies** &nbsp;·&nbsp; Mar 2025 – Apr 2026
+
+- Owned a standalone **real-time chat service** (Node.js, Socket.io) integrated into **CyberRange**, a licensed cybersecurity training platform used by students, professors and security professionals. Authenticated users with the platform's existing login token and mapped chat groups to its user and team data.
+- Built backend components for a **Security Operations Center (SOC) application**: Elasticsearch queries for log and alert retrieval, and MySQL stored procedures and triggers.
+- Designed REST APIs and MySQL schemas in **NestJS**, with JWT authentication, role-based access control and API documentation (Swagger/OpenAPI).
+
+## Technical Skills
+
+| | |
+| :-- | :-- |
+| **Languages** | ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![SQL](https://img.shields.io/badge/SQL-336791?style=flat-square&logo=postgresql&logoColor=white) |
+| **Backend** | ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white) ![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=flat-square&logo=nestjs&logoColor=white) ![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white) ![Django REST](https://img.shields.io/badge/Django_REST-092E20?style=flat-square&logo=django&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white) ![Socket.io](https://img.shields.io/badge/Socket.io-010101?style=flat-square&logo=socketdotio&logoColor=white) ![JWT](https://img.shields.io/badge/JWT_/_RBAC-000000?style=flat-square&logo=jsonwebtokens&logoColor=white) |
+| **Data & Search** | ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white) ![Elasticsearch](https://img.shields.io/badge/Elasticsearch-005571?style=flat-square&logo=elasticsearch&logoColor=white) ![OpenSearch](https://img.shields.io/badge/OpenSearch-005EB8?style=flat-square&logo=opensearch&logoColor=white) ![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white) |
+| **Cloud & DevOps** | ![AWS](https://img.shields.io/badge/AWS_EC2_/_S3-FF9900?style=flat-square&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white) ![Podman](https://img.shields.io/badge/Podman-892CA0?style=flat-square&logo=podman&logoColor=white) ![Nginx](https://img.shields.io/badge/Nginx-009639?style=flat-square&logo=nginx&logoColor=white) ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black) ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) |
+| **AI / LLM** | ![LLM Tool Calling](https://img.shields.io/badge/LLM_Tool_Calling-412991?style=flat-square) ![RAG](https://img.shields.io/badge/RAG-6E40C9?style=flat-square) ![Python](https://img.shields.io/badge/Python_AI_Apps-3776AB?style=flat-square&logo=python&logoColor=white) |
+| **Security** | ![SOC](https://img.shields.io/badge/SOC_Fundamentals-B31B1B?style=flat-square) ![DFIR](https://img.shields.io/badge/DFIR_Fundamentals-B31B1B?style=flat-square) ![API Security](https://img.shields.io/badge/API_Security-B31B1B?style=flat-square) |
+| **Testing & Tools** | ![pytest](https://img.shields.io/badge/pytest-0A9EDC?style=flat-square&logo=pytest&logoColor=white) ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white) ![Swagger](https://img.shields.io/badge/Swagger_/_OpenAPI-85EA2D?style=flat-square&logo=swagger&logoColor=black) |
+
+## Featured Projects
 
 | Project | What it does | Stack |
-| --- | --- | --- |
-| [**llm-file-assistant**](https://github.com/bhomik27/llm-file-assistant) | LLM tool-calling app: the model lists, reads, searches and writes resume files (PDF, DOCX, TXT), with file access restricted to the project directory | Python, OpenAI SDK, OpenRouter, pytest-style tests |
+| :-- | :-- | :-- |
+| [**llm-file-assistant**](https://github.com/bhomik27/llm-file-assistant) | LLM tool-calling app: the model lists, reads, searches and writes resume files (PDF, DOCX, TXT), with file access restricted to the project directory | Python, OpenAI SDK, OpenRouter |
 | [**subLedger**](https://github.com/bhomik27/subLedger) | Subscription and billing backend: plans, subscriptions, invoices, payments and an append-only ledger, with a routes → services → repositories design and an ERD | FastAPI, SQLAlchemy, Docker, pytest |
-| [**pulseNotify**](https://github.com/bhomik27/pulseNotify) | Flight price alert backend: Celery beat checks prices every 60 seconds and fires async notifications, with JWT auth and role-based admin summary | Django REST, Celery, Redis, PostgreSQL, Docker |
-| [**Expense Tracker**](https://github.com/bhomik27/expense_tracker_Full_Stack) | Full-stack expense app with JWT auth, password reset, Razorpay payments for premium access and expense reports stored on AWS S3 | Node.js, Express, MySQL/Sequelize, AWS S3 |
+| [**pulseNotify**](https://github.com/bhomik27/pulseNotify) | Flight price alert backend: Celery beat checks prices every 60 seconds and fires async notifications, with JWT auth and an admin summary | Django REST, Celery, Redis, PostgreSQL |
+| [**Expense Tracker**](https://github.com/bhomik27/expense_tracker_Full_Stack) | Full-stack expense app with JWT auth, password reset, Razorpay payments and expense reports stored on AWS S3 | Node.js, Express, MySQL, AWS S3 |
+
+## Current Focus
+
+- Building **RAG applications** and **LLM tool-calling / agent workflows** in Python (Airtribe AI-first developer cohort)
+- Advanced **data structures and algorithms**
 
 ---
 
-### 🌐 Connect with Me
-
-<p align="left">
-<a href="https://linkedin.com/in/bhomik27" target="blank">
-  <img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="bhomik27" height="30" width="40" />
-</a>
-<a href="https://www.hackerrank.com/bhomikmaheshwar1" target="blank">
-  <img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/hackerrank.svg" alt="bhomikmaheshwar1" height="30" width="40" />
-</a>
-<a href="https://www.leetcode.com/bhomi27" target="blank">
-  <img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/leet-code.svg" alt="bhomi27" height="30" width="40" />
-</a>
-<a href="https://auth.geeksforgeeks.org/user/bhomik27" target="blank">
-  <img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/geeks-for-geeks.svg" alt="bhomik27" height="30" width="40" />
-</a>
-</p>
-
----
-
-### 🛠️ Languages and Tools
-
-<p align="left">
-<a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/></a>
-<a href="https://www.typescriptlang.org/"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="typescript" width="40" height="40"/></a>
-<a href="https://www.python.org/"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/></a>
-<a href="https://nodejs.org/"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/></a>
-<a href="https://nestjs.com/"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nestjs/nestjs-original.svg" alt="nestjs" width="40" height="40"/></a>
-<a href="https://www.djangoproject.com/"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/django/django-plain.svg" alt="django" width="40" height="40"/></a>
-<a href="https://fastapi.tiangolo.com/"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/fastapi/fastapi-original.svg" alt="fastapi" width="40" height="40"/></a>
-<a href="https://www.mysql.com/"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/></a>
-<a href="https://www.elastic.co/elasticsearch/"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/elasticsearch/elasticsearch-original.svg" alt="elasticsearch" width="40" height="40"/></a>
-<a href="https://opensearch.org/"><img src="https://raw.githubusercontent.com/opensearch-project/project-website/main/static/img/opensearch-logo.svg" alt="opensearch" width="40" height="40"/></a>
-<a href="https://redis.io/"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redis/redis-original-wordmark.svg" alt="redis" width="40" height="40"/></a>
-<a href="https://www.docker.com/"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" alt="docker" width="40" height="40"/></a>
-<a href="https://podman.io/"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/podman/podman-original.svg" alt="podman" width="40" height="40"/></a>
-<a href="https://aws.amazon.com/"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" alt="aws" width="40" height="40"/></a>
-<a href="https://www.linux.org/"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/></a>
-<a href="https://git-scm.com/"><img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/></a>
-<a href="https://www.postman.com/"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postman/postman-original.svg" alt="postman" width="40" height="40"/></a>
-</p>
-
-**Also:** JWT/RBAC · Socket.io/WebSocket · MySQL stored procedures and triggers · RAG and LLM tool calling · SOC and DFIR fundamentals
-
----
-
-### 🌱 Currently Learning
-
-- Building **RAG applications** and **LLM tool-calling / agent workflows** in Python
-- Advanced **DSA** and problem solving
-- Deploying my projects live (demos coming soon)
-
----
-
-### 📊 GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=bhomik27&show_icons=true&locale=en&layout=compact&theme=tokyonight" alt="bhomik27" />
-</p>
-
----
-
-### 🧩 Fun Fact
-> “I believe secure and scalable software isn’t built overnight — it’s engineered with curiosity, discipline, and constant learning.” 🚀
+<p align="center"><sub>Open to backend and AI engineering roles · <a href="mailto:bhomikmaheshwari27@gmail.com">bhomikmaheshwari27@gmail.com</a></sub></p>
